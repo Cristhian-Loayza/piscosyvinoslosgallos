@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+body{
+    background: #dfdfdf;
+}
+nav{
+    background: #dfdfdf;
+    height: 80px;
+    width: 100%;
+}
+.enlace{
+    position: absolute;
+    padding: 20px 50px;
+}
+.logo{
+    width: 350px;
+    padding: 10px;
+}
+
+.cont-ul{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    right: 0%;
+    justify-content: space-between;
+    margin-right: 0%;
+}
+.develop:hover > .ul-second{
+    display: block;
+}
+.ul-second{
+    position: absolute;
+    display: none;
+    transform: translateY(15px);
+}
+.ul-second >li{
+    border-bottom: 1px #fff;
+    text-align: center;
+    background-color: #24252a;
+    padding: 25px;
+    width: 100%;
+    transform: translateX(-15px);
+    padding: 20px;
+}
+.ul-second >li:hover{
+    background-color: rgb(230, 0, 255);
+}
+.develop:hover > .ul-second{
+    display: block;
+}
+.img-fluid{
+    padding: 50px;
+    max-width: 100%;
+    height: auto;
+}
+.bottonweb{
+    background: green;
+    border: 3px solid rgb(220, 0, 0);
+    color: rgb(227, 31, 31);
+    background: linear-gradient(to right, #24252a 50%,
+    transparent 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+    font-family: Impact;
+}
+nav ul{
+    float: right;
+    margin-right: 20px;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+}
+nav ul li a{
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    padding: 7px 13px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover{
+     font-family:'Franklin Gothic Medium';
+    padding: 4px;
+    background: red;
+    font-size: 15px;
+    padding: 7px 13px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+li a.active, li a:hover{
+    background: rgb(2, 191, 30);
+    transition: .5s;
+}
+.checkbtn{
+    font-size: 30px;
+    color: rgb(24, 8, 255);
+    float: right;
+    margin-right: 40px;
+    line-height: 80px;
+    cursor: pointer ;
+    display: none;
+}
+#check{
+    display: none;
+}
+
+@media (max-width: 950px){
+    .enlace{
+        padding-left: 20px;
+    }
+    nav ul li a{
+        font-size: 16px;
+    }
+}
+@media (max-width: 850px){
+    .checkbtn{
+        display: block;
+    }
+    ul{
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background: #910f0f;
+        top: 80px;
+        left: -100%;
+        text-align: center;
+        transition: all .5s;
+    }
+    nav ul li{
+        display: block;
+        margin: 50px 0;
+        line-height: 30px;
+    }
+    nav ul li a{
+        font-size: 20px;
+    }
+    li a:hover, li a.active{
+        background: none;
+        color: rgb(247, 238, 238);
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+    }
+    #check:checked ~ ul{
+        left: 0;
+    }
+}
